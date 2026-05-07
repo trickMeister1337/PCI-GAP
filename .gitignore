@@ -1,0 +1,19 @@
+# PDFs gerados — nunca subir documentos de clientes
+*.pdf
+*.pdf:Zone.Identifier
+
+# Políticas e documentos internos
+politicas_pci/
+*.docx
+*.xlsx
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+*Zone.Identifier
